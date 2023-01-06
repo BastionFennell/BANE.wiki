@@ -1,5 +1,3 @@
-# BANE-102
-
 **Containment Class**: Safe
 
 **Description**: BANE-102 seems to be a normal looking package of children’s crayons from the ████████ region. Initial inspection does not reveal any sort of anomalous properties.
